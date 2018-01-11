@@ -1,1 +1,0 @@
-You can see DEMO on http://igorbojk.kl.com.ua/slider/
